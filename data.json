@@ -1,14 +1,14 @@
 {
   "location": "Morro Bay, California",
   "date_display": "Saturday, November 28, 2026",
-  "updated_display": "2:34 PM PST",
+  "updated_display": "7:13 PM PST",
   "diablo": {
     "station": "46215",
     "name": "Diablo Canyon",
-    "wave_height_ft": 6.6,
-    "period_sec": 14.0,
-    "direction_deg": 251.0,
-    "water_temp_f": 70.0
+    "wave_height_ft": 5.2,
+    "period_sec": 12.0,
+    "direction_deg": 274.0,
+    "water_temp_f": 69.6
   },
   "offshore": {
     "station": "46011",
@@ -1248,51 +1248,6 @@
   ],
   "wind_forecast": [
     {
-      "time": "2 PM",
-      "date": "Sat",
-      "hour": 14,
-      "temperature_f": 69,
-      "wind_speed": "10 mph",
-      "wind_direction": "S",
-      "short_forecast": "Partly Sunny"
-    },
-    {
-      "time": "3 PM",
-      "date": "Sat",
-      "hour": 15,
-      "temperature_f": 69,
-      "wind_speed": "10 mph",
-      "wind_direction": "S",
-      "short_forecast": "Partly Sunny"
-    },
-    {
-      "time": "4 PM",
-      "date": "Sat",
-      "hour": 16,
-      "temperature_f": 67,
-      "wind_speed": "5 mph",
-      "wind_direction": "S",
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "time": "5 PM",
-      "date": "Sat",
-      "hour": 17,
-      "temperature_f": 65,
-      "wind_speed": "5 mph",
-      "wind_direction": "S",
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "time": "6 PM",
-      "date": "Sat",
-      "hour": 18,
-      "temperature_f": 64,
-      "wind_speed": "5 mph",
-      "wind_direction": "S",
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
       "time": "7 PM",
       "date": "Sat",
       "hour": 19,
@@ -1524,6 +1479,51 @@
       "temperature_f": 64,
       "wind_speed": "10 mph",
       "wind_direction": "SSW",
+      "short_forecast": "Light Rain"
+    },
+    {
+      "time": "9 PM",
+      "date": "Sun",
+      "hour": 21,
+      "temperature_f": 64,
+      "wind_speed": "10 mph",
+      "wind_direction": "SSW",
+      "short_forecast": "Light Rain"
+    },
+    {
+      "time": "10 PM",
+      "date": "Sun",
+      "hour": 22,
+      "temperature_f": 64,
+      "wind_speed": "10 mph",
+      "wind_direction": "SSW",
+      "short_forecast": "Light Rain"
+    },
+    {
+      "time": "11 PM",
+      "date": "Sun",
+      "hour": 23,
+      "temperature_f": 64,
+      "wind_speed": "10 mph",
+      "wind_direction": "SSW",
+      "short_forecast": "Light Rain"
+    },
+    {
+      "time": "12 AM",
+      "date": "Mon",
+      "hour": 0,
+      "temperature_f": 64,
+      "wind_speed": "10 mph",
+      "wind_direction": "SSW",
+      "short_forecast": "Light Rain"
+    },
+    {
+      "time": "1 AM",
+      "date": "Mon",
+      "hour": 1,
+      "temperature_f": 64,
+      "wind_speed": "5 mph",
+      "wind_direction": "WSW",
       "short_forecast": "Light Rain"
     }
   ]
