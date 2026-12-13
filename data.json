@@ -1,14 +1,14 @@
 {
   "location": "Morro Bay, California",
   "date_display": "Saturday, December 12, 2026",
-  "updated_display": "1:24 AM PST",
+  "updated_display": "5:29 PM PST",
   "diablo": {
     "station": "46215",
     "name": "Diablo Canyon",
-    "wave_height_ft": 7.5,
-    "period_sec": 13.0,
-    "direction_deg": 261.0,
-    "water_temp_f": 67.8
+    "wave_height_ft": 7.2,
+    "period_sec": 12.0,
+    "direction_deg": 282.0,
+    "water_temp_f": 67.3
   },
   "offshore": {
     "station": "46011",
@@ -1248,154 +1248,10 @@
   ],
   "wind_forecast": [
     {
-      "time": "1 AM",
-      "date": "Sat",
-      "hour": 1,
-      "temperature_f": 48,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "time": "2 AM",
-      "date": "Sat",
-      "hour": 2,
-      "temperature_f": 47,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "time": "3 AM",
-      "date": "Sat",
-      "hour": 3,
-      "temperature_f": 47,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Cloudy"
-    },
-    {
-      "time": "4 AM",
-      "date": "Sat",
-      "hour": 4,
-      "temperature_f": 47,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Clear"
-    },
-    {
-      "time": "5 AM",
-      "date": "Sat",
-      "hour": 5,
-      "temperature_f": 47,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Clear"
-    },
-    {
-      "time": "6 AM",
-      "date": "Sat",
-      "hour": 6,
-      "temperature_f": 46,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "7 AM",
-      "date": "Sat",
-      "hour": 7,
-      "temperature_f": 46,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "8 AM",
-      "date": "Sat",
-      "hour": 8,
-      "temperature_f": 47,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "9 AM",
-      "date": "Sat",
-      "hour": 9,
-      "temperature_f": 51,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "10 AM",
-      "date": "Sat",
-      "hour": 10,
-      "temperature_f": 53,
-      "wind_speed": "15 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "11 AM",
-      "date": "Sat",
-      "hour": 11,
-      "temperature_f": 55,
-      "wind_speed": "15 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "12 PM",
-      "date": "Sat",
-      "hour": 12,
-      "temperature_f": 57,
-      "wind_speed": "15 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "1 PM",
-      "date": "Sat",
-      "hour": 13,
-      "temperature_f": 59,
-      "wind_speed": "10 mph",
-      "wind_direction": "N",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "2 PM",
-      "date": "Sat",
-      "hour": 14,
-      "temperature_f": 59,
-      "wind_speed": "10 mph",
-      "wind_direction": "N",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "3 PM",
-      "date": "Sat",
-      "hour": 15,
-      "temperature_f": 59,
-      "wind_speed": "10 mph",
-      "wind_direction": "N",
-      "short_forecast": "Sunny"
-    },
-    {
-      "time": "4 PM",
-      "date": "Sat",
-      "hour": 16,
-      "temperature_f": 58,
-      "wind_speed": "10 mph",
-      "wind_direction": "NE",
-      "short_forecast": "Sunny"
-    },
-    {
       "time": "5 PM",
       "date": "Sat",
       "hour": 17,
-      "temperature_f": 53,
+      "temperature_f": 55,
       "wind_speed": "10 mph",
       "wind_direction": "NE",
       "short_forecast": "Sunny"
@@ -1404,7 +1260,7 @@
       "time": "6 PM",
       "date": "Sat",
       "hour": 18,
-      "temperature_f": 50,
+      "temperature_f": 53,
       "wind_speed": "10 mph",
       "wind_direction": "NE",
       "short_forecast": "Clear"
@@ -1413,8 +1269,8 @@
       "time": "7 PM",
       "date": "Sat",
       "hour": 19,
-      "temperature_f": 48,
-      "wind_speed": "15 mph",
+      "temperature_f": 51,
+      "wind_speed": "10 mph",
       "wind_direction": "NE",
       "short_forecast": "Clear"
     },
@@ -1422,8 +1278,8 @@
       "time": "8 PM",
       "date": "Sat",
       "hour": 20,
-      "temperature_f": 46,
-      "wind_speed": "15 mph",
+      "temperature_f": 49,
+      "wind_speed": "10 mph",
       "wind_direction": "NE",
       "short_forecast": "Clear"
     },
@@ -1431,8 +1287,8 @@
       "time": "9 PM",
       "date": "Sat",
       "hour": 21,
-      "temperature_f": 45,
-      "wind_speed": "15 mph",
+      "temperature_f": 48,
+      "wind_speed": "10 mph",
       "wind_direction": "NE",
       "short_forecast": "Clear"
     },
@@ -1440,80 +1296,80 @@
       "time": "10 PM",
       "date": "Sat",
       "hour": 22,
-      "temperature_f": 45,
-      "wind_speed": "15 mph",
-      "wind_direction": "NE",
+      "temperature_f": 47,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
       "short_forecast": "Mostly Clear"
     },
     {
       "time": "11 PM",
       "date": "Sat",
       "hour": 23,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
-      "wind_direction": "NE",
+      "temperature_f": 47,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
       "short_forecast": "Mostly Clear"
     },
     {
       "time": "12 AM",
       "date": "Sun",
       "hour": 0,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
-      "wind_direction": "NE",
+      "temperature_f": 46,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
       "short_forecast": "Mostly Clear"
     },
     {
       "time": "1 AM",
       "date": "Sun",
       "hour": 1,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
-      "wind_direction": "NE",
+      "temperature_f": 46,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
       "short_forecast": "Mostly Clear"
     },
     {
       "time": "2 AM",
       "date": "Sun",
       "hour": 2,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
-      "wind_direction": "NE",
+      "temperature_f": 46,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
       "short_forecast": "Mostly Clear"
     },
     {
       "time": "3 AM",
       "date": "Sun",
       "hour": 3,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
-      "wind_direction": "NE",
+      "temperature_f": 46,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
       "short_forecast": "Mostly Clear"
     },
     {
       "time": "4 AM",
       "date": "Sun",
       "hour": 4,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
+      "temperature_f": 45,
+      "wind_speed": "10 mph",
       "wind_direction": "NE",
-      "short_forecast": "Clear"
+      "short_forecast": "Mostly Clear"
     },
     {
       "time": "5 AM",
       "date": "Sun",
       "hour": 5,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
+      "temperature_f": 46,
+      "wind_speed": "10 mph",
       "wind_direction": "NE",
-      "short_forecast": "Clear"
+      "short_forecast": "Mostly Clear"
     },
     {
       "time": "6 AM",
       "date": "Sun",
       "hour": 6,
-      "temperature_f": 43,
-      "wind_speed": "15 mph",
+      "temperature_f": 46,
+      "wind_speed": "10 mph",
       "wind_direction": "NE",
       "short_forecast": "Sunny"
     },
@@ -1521,10 +1377,154 @@
       "time": "7 AM",
       "date": "Sun",
       "hour": 7,
-      "temperature_f": 44,
-      "wind_speed": "15 mph",
+      "temperature_f": 46,
+      "wind_speed": "10 mph",
       "wind_direction": "NE",
       "short_forecast": "Sunny"
+    },
+    {
+      "time": "8 AM",
+      "date": "Sun",
+      "hour": 8,
+      "temperature_f": 48,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "9 AM",
+      "date": "Sun",
+      "hour": 9,
+      "temperature_f": 51,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "10 AM",
+      "date": "Sun",
+      "hour": 10,
+      "temperature_f": 55,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "11 AM",
+      "date": "Sun",
+      "hour": 11,
+      "temperature_f": 58,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "12 PM",
+      "date": "Sun",
+      "hour": 12,
+      "temperature_f": 60,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "1 PM",
+      "date": "Sun",
+      "hour": 13,
+      "temperature_f": 63,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "2 PM",
+      "date": "Sun",
+      "hour": 14,
+      "temperature_f": 63,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "3 PM",
+      "date": "Sun",
+      "hour": 15,
+      "temperature_f": 62,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "4 PM",
+      "date": "Sun",
+      "hour": 16,
+      "temperature_f": 62,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "5 PM",
+      "date": "Sun",
+      "hour": 17,
+      "temperature_f": 58,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "6 PM",
+      "date": "Sun",
+      "hour": 18,
+      "temperature_f": 55,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Clear"
+    },
+    {
+      "time": "7 PM",
+      "date": "Sun",
+      "hour": 19,
+      "temperature_f": 53,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Clear"
+    },
+    {
+      "time": "8 PM",
+      "date": "Sun",
+      "hour": 20,
+      "temperature_f": 50,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Clear"
+    },
+    {
+      "time": "9 PM",
+      "date": "Sun",
+      "hour": 21,
+      "temperature_f": 49,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Clear"
+    },
+    {
+      "time": "10 PM",
+      "date": "Sun",
+      "hour": 22,
+      "temperature_f": 49,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Clear"
+    },
+    {
+      "time": "11 PM",
+      "date": "Sun",
+      "hour": 23,
+      "temperature_f": 49,
+      "wind_speed": "10 mph",
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Clear"
     }
   ]
 }
