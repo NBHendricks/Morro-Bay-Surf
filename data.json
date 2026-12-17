@@ -1,14 +1,14 @@
 {
   "location": "Morro Bay, California",
   "date_display": "Wednesday, December 16, 2026",
-  "updated_display": "10:52 AM PST",
+  "updated_display": "4:52 PM PST",
   "diablo": {
     "station": "46215",
     "name": "Diablo Canyon",
-    "wave_height_ft": 5.9,
+    "wave_height_ft": 6.6,
     "period_sec": 13.0,
-    "direction_deg": 264.0,
-    "water_temp_f": 70.3
+    "direction_deg": 275.0,
+    "water_temp_f": 66.6
   },
   "offshore": {
     "station": "46011",
@@ -1248,60 +1248,6 @@
   ],
   "wind_forecast": [
     {
-      "time": "10 AM",
-      "date": "Wed",
-      "hour": 10,
-      "temperature_f": 62,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Sunny"
-    },
-    {
-      "time": "11 AM",
-      "date": "Wed",
-      "hour": 11,
-      "temperature_f": 65,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Sunny"
-    },
-    {
-      "time": "12 PM",
-      "date": "Wed",
-      "hour": 12,
-      "temperature_f": 67,
-      "wind_speed": "10 mph",
-      "wind_direction": "NNE",
-      "short_forecast": "Mostly Sunny"
-    },
-    {
-      "time": "1 PM",
-      "date": "Wed",
-      "hour": 13,
-      "temperature_f": 68,
-      "wind_speed": "10 mph",
-      "wind_direction": "N",
-      "short_forecast": "Mostly Sunny"
-    },
-    {
-      "time": "2 PM",
-      "date": "Wed",
-      "hour": 14,
-      "temperature_f": 69,
-      "wind_speed": "10 mph",
-      "wind_direction": "N",
-      "short_forecast": "Mostly Sunny"
-    },
-    {
-      "time": "3 PM",
-      "date": "Wed",
-      "hour": 15,
-      "temperature_f": 68,
-      "wind_speed": "10 mph",
-      "wind_direction": "N",
-      "short_forecast": "Mostly Sunny"
-    },
-    {
       "time": "4 PM",
       "date": "Wed",
       "hour": 16,
@@ -1525,6 +1471,60 @@
       "wind_speed": "10 mph",
       "wind_direction": "NNE",
       "short_forecast": "Mostly Sunny"
+    },
+    {
+      "time": "5 PM",
+      "date": "Thu",
+      "hour": 17,
+      "temperature_f": 63,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Mostly Sunny"
+    },
+    {
+      "time": "6 PM",
+      "date": "Thu",
+      "hour": 18,
+      "temperature_f": 60,
+      "wind_speed": "10 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Partly Cloudy"
+    },
+    {
+      "time": "7 PM",
+      "date": "Thu",
+      "hour": 19,
+      "temperature_f": 58,
+      "wind_speed": "15 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Partly Cloudy"
+    },
+    {
+      "time": "8 PM",
+      "date": "Thu",
+      "hour": 20,
+      "temperature_f": 57,
+      "wind_speed": "15 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Partly Cloudy"
+    },
+    {
+      "time": "9 PM",
+      "date": "Thu",
+      "hour": 21,
+      "temperature_f": 57,
+      "wind_speed": "15 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Partly Cloudy"
+    },
+    {
+      "time": "10 PM",
+      "date": "Thu",
+      "hour": 22,
+      "temperature_f": 56,
+      "wind_speed": "15 mph",
+      "wind_direction": "NNE",
+      "short_forecast": "Partly Cloudy"
     }
   ]
 }
