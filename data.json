@@ -1,14 +1,14 @@
 {
   "location": "Morro Bay, California",
   "date_display": "Saturday, December 26, 2026",
-  "updated_display": "6:25 AM PST",
+  "updated_display": "11:03 AM PST",
   "diablo": {
     "station": "46215",
     "name": "Diablo Canyon",
-    "wave_height_ft": 7.5,
-    "period_sec": 14.0,
-    "direction_deg": 261.0,
-    "water_temp_f": 68.9
+    "wave_height_ft": 5.6,
+    "period_sec": 13.0,
+    "direction_deg": 267.0,
+    "water_temp_f": 67.5
   },
   "offshore": {
     "station": "46011",
@@ -1248,67 +1248,22 @@
   ],
   "wind_forecast": [
     {
-      "time": "6 AM",
-      "date": "Sat",
-      "hour": 6,
-      "temperature_f": 53,
-      "wind_speed": "5 mph",
-      "wind_direction": "SE",
-      "short_forecast": "Scattered Rain Showers"
-    },
-    {
-      "time": "7 AM",
-      "date": "Sat",
-      "hour": 7,
-      "temperature_f": 53,
-      "wind_speed": "5 mph",
-      "wind_direction": "SE",
-      "short_forecast": "Scattered Rain Showers"
-    },
-    {
-      "time": "8 AM",
-      "date": "Sat",
-      "hour": 8,
-      "temperature_f": 54,
-      "wind_speed": "5 mph",
-      "wind_direction": "SE",
-      "short_forecast": "Scattered Rain Showers"
-    },
-    {
-      "time": "9 AM",
-      "date": "Sat",
-      "hour": 9,
-      "temperature_f": 56,
-      "wind_speed": "5 mph",
-      "wind_direction": "SE",
-      "short_forecast": "Scattered Rain Showers"
-    },
-    {
-      "time": "10 AM",
-      "date": "Sat",
-      "hour": 10,
-      "temperature_f": 60,
-      "wind_speed": "10 mph",
-      "wind_direction": "S",
-      "short_forecast": "Chance Rain Showers"
-    },
-    {
       "time": "11 AM",
       "date": "Sat",
       "hour": 11,
       "temperature_f": 61,
       "wind_speed": "10 mph",
       "wind_direction": "S",
-      "short_forecast": "Chance Rain Showers"
+      "short_forecast": "Light Rain Likely"
     },
     {
       "time": "12 PM",
       "date": "Sat",
       "hour": 12,
-      "temperature_f": 61,
+      "temperature_f": 62,
       "wind_speed": "10 mph",
       "wind_direction": "S",
-      "short_forecast": "Chance Rain Showers"
+      "short_forecast": "Light Rain Likely"
     },
     {
       "time": "1 PM",
@@ -1316,44 +1271,44 @@
       "hour": 13,
       "temperature_f": 62,
       "wind_speed": "15 mph",
-      "wind_direction": "SSW",
-      "short_forecast": "Chance Rain Showers"
+      "wind_direction": "SW",
+      "short_forecast": "Light Rain Likely"
     },
     {
       "time": "2 PM",
       "date": "Sat",
       "hour": 14,
-      "temperature_f": 62,
+      "temperature_f": 61,
       "wind_speed": "15 mph",
-      "wind_direction": "SSW",
-      "short_forecast": "Chance Rain Showers"
+      "wind_direction": "SW",
+      "short_forecast": "Light Rain Likely"
     },
     {
       "time": "3 PM",
       "date": "Sat",
       "hour": 15,
-      "temperature_f": 61,
+      "temperature_f": 62,
       "wind_speed": "15 mph",
-      "wind_direction": "SSW",
-      "short_forecast": "Chance Rain Showers"
+      "wind_direction": "SW",
+      "short_forecast": "Light Rain Likely"
     },
     {
       "time": "4 PM",
       "date": "Sat",
       "hour": 16,
-      "temperature_f": 61,
+      "temperature_f": 60,
       "wind_speed": "10 mph",
       "wind_direction": "SW",
-      "short_forecast": "Widespread Rain Showers"
+      "short_forecast": "Light Rain"
     },
     {
       "time": "5 PM",
       "date": "Sat",
       "hour": 17,
-      "temperature_f": 59,
+      "temperature_f": 60,
       "wind_speed": "10 mph",
       "wind_direction": "SW",
-      "short_forecast": "Widespread Rain Showers"
+      "short_forecast": "Light Rain"
     },
     {
       "time": "6 PM",
@@ -1362,34 +1317,34 @@
       "temperature_f": 59,
       "wind_speed": "10 mph",
       "wind_direction": "SW",
-      "short_forecast": "Widespread Rain Showers"
+      "short_forecast": "Light Rain"
     },
     {
       "time": "7 PM",
       "date": "Sat",
       "hour": 19,
-      "temperature_f": 58,
+      "temperature_f": 57,
       "wind_speed": "5 mph",
-      "wind_direction": "WSW",
-      "short_forecast": "Widespread Rain Showers"
+      "wind_direction": "W",
+      "short_forecast": "Light Rain"
     },
     {
       "time": "8 PM",
       "date": "Sat",
       "hour": 20,
-      "temperature_f": 58,
+      "temperature_f": 57,
       "wind_speed": "5 mph",
-      "wind_direction": "WSW",
-      "short_forecast": "Widespread Rain Showers"
+      "wind_direction": "W",
+      "short_forecast": "Light Rain"
     },
     {
       "time": "9 PM",
       "date": "Sat",
       "hour": 21,
-      "temperature_f": 57,
+      "temperature_f": 56,
       "wind_speed": "5 mph",
-      "wind_direction": "WSW",
-      "short_forecast": "Widespread Rain Showers"
+      "wind_direction": "W",
+      "short_forecast": "Light Rain"
     },
     {
       "time": "10 PM",
@@ -1398,16 +1353,16 @@
       "temperature_f": 56,
       "wind_speed": "5 mph",
       "wind_direction": "ENE",
-      "short_forecast": "Isolated Rain Showers"
+      "short_forecast": "Slight Chance Light Rain"
     },
     {
       "time": "11 PM",
       "date": "Sat",
       "hour": 23,
-      "temperature_f": 56,
+      "temperature_f": 55,
       "wind_speed": "5 mph",
       "wind_direction": "ENE",
-      "short_forecast": "Isolated Rain Showers"
+      "short_forecast": "Slight Chance Light Rain"
     },
     {
       "time": "12 AM",
@@ -1416,7 +1371,7 @@
       "temperature_f": 55,
       "wind_speed": "5 mph",
       "wind_direction": "ENE",
-      "short_forecast": "Isolated Rain Showers"
+      "short_forecast": "Slight Chance Light Rain"
     },
     {
       "time": "1 AM",
@@ -1425,34 +1380,34 @@
       "temperature_f": 54,
       "wind_speed": "5 mph",
       "wind_direction": "ENE",
-      "short_forecast": "Isolated Rain Showers"
+      "short_forecast": "Slight Chance Light Rain"
     },
     {
       "time": "2 AM",
       "date": "Sun",
       "hour": 2,
-      "temperature_f": 54,
+      "temperature_f": 53,
       "wind_speed": "5 mph",
       "wind_direction": "ENE",
-      "short_forecast": "Isolated Rain Showers"
+      "short_forecast": "Slight Chance Light Rain"
     },
     {
       "time": "3 AM",
       "date": "Sun",
       "hour": 3,
-      "temperature_f": 53,
+      "temperature_f": 52,
       "wind_speed": "5 mph",
       "wind_direction": "ENE",
-      "short_forecast": "Isolated Rain Showers"
+      "short_forecast": "Slight Chance Light Rain"
     },
     {
       "time": "4 AM",
       "date": "Sun",
       "hour": 4,
-      "temperature_f": 53,
+      "temperature_f": 52,
       "wind_speed": "5 mph",
-      "wind_direction": "ENE",
-      "short_forecast": "Mostly Clear"
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "time": "5 AM",
@@ -1460,17 +1415,17 @@
       "hour": 5,
       "temperature_f": 52,
       "wind_speed": "5 mph",
-      "wind_direction": "ENE",
-      "short_forecast": "Mostly Clear"
+      "wind_direction": "NE",
+      "short_forecast": "Mostly Cloudy"
     },
     {
       "time": "6 AM",
       "date": "Sun",
       "hour": 6,
-      "temperature_f": 52,
+      "temperature_f": 50,
       "wind_speed": "5 mph",
-      "wind_direction": "ENE",
-      "short_forecast": "Sunny"
+      "wind_direction": "NE",
+      "short_forecast": "Partly Sunny"
     },
     {
       "time": "7 AM",
@@ -1478,17 +1433,17 @@
       "hour": 7,
       "temperature_f": 50,
       "wind_speed": "5 mph",
-      "wind_direction": "NE",
-      "short_forecast": "Sunny"
+      "wind_direction": "ENE",
+      "short_forecast": "Partly Sunny"
     },
     {
       "time": "8 AM",
       "date": "Sun",
       "hour": 8,
-      "temperature_f": 51,
+      "temperature_f": 50,
       "wind_speed": "5 mph",
-      "wind_direction": "NE",
-      "short_forecast": "Sunny"
+      "wind_direction": "ENE",
+      "short_forecast": "Partly Sunny"
     },
     {
       "time": "9 AM",
@@ -1496,25 +1451,25 @@
       "hour": 9,
       "temperature_f": 53,
       "wind_speed": "5 mph",
-      "wind_direction": "NE",
-      "short_forecast": "Sunny"
+      "wind_direction": "ENE",
+      "short_forecast": "Partly Sunny"
     },
     {
       "time": "10 AM",
       "date": "Sun",
       "hour": 10,
-      "temperature_f": 58,
+      "temperature_f": 56,
       "wind_speed": "5 mph",
-      "wind_direction": "ENE",
+      "wind_direction": "N",
       "short_forecast": "Sunny"
     },
     {
       "time": "11 AM",
       "date": "Sun",
       "hour": 11,
-      "temperature_f": 61,
+      "temperature_f": 60,
       "wind_speed": "5 mph",
-      "wind_direction": "ENE",
+      "wind_direction": "N",
       "short_forecast": "Sunny"
     },
     {
@@ -1523,7 +1478,52 @@
       "hour": 12,
       "temperature_f": 63,
       "wind_speed": "5 mph",
-      "wind_direction": "ENE",
+      "wind_direction": "N",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "1 PM",
+      "date": "Sun",
+      "hour": 13,
+      "temperature_f": 64,
+      "wind_speed": "5 mph",
+      "wind_direction": "NW",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "2 PM",
+      "date": "Sun",
+      "hour": 14,
+      "temperature_f": 65,
+      "wind_speed": "5 mph",
+      "wind_direction": "NW",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "3 PM",
+      "date": "Sun",
+      "hour": 15,
+      "temperature_f": 64,
+      "wind_speed": "5 mph",
+      "wind_direction": "NW",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "4 PM",
+      "date": "Sun",
+      "hour": 16,
+      "temperature_f": 64,
+      "wind_speed": "0 mph",
+      "wind_direction": "",
+      "short_forecast": "Sunny"
+    },
+    {
+      "time": "5 PM",
+      "date": "Sun",
+      "hour": 17,
+      "temperature_f": 61,
+      "wind_speed": "0 mph",
+      "wind_direction": "",
       "short_forecast": "Sunny"
     }
   ]
